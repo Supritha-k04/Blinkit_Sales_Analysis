@@ -36,5 +36,5 @@ Data cleaning and transformation using Power Query.
 Creating interactive dashboards and visualizations.
 Using DAX measures to calculate business KPI's
 Analysing sales performance to identify business trends and sales
-Sales
+
 
